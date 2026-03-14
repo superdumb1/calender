@@ -1,0 +1,10 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // This is the "engine" that builds Android apps
+        classpath 'com.android.tools.build:gradle:8.2.0'
+    }
+}
